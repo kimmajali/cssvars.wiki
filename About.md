@@ -1,19 +1,23 @@
 # HTML-Template-Clean---No-Frameworks-
 
-About
+## About
 This project has one main purpose to use as fewer resources as possible
-
 Most templates are built using Bootstrap, Jquery, Font awesome, and many other resources and that affects the page load speed.
 
-Technologies
-HTML
-CSS
-JavaScript
-Tools
-Github https://github.com/
-Visual Studio Code https://code.visualstudio.com/
-HTML Syntax Checker  Ctrl + P and then paste ext install HTMLHint
-СSS Syntax Checker  Ctrl + P and then paste ext install csslint
+## Author
+* Kim Majali
+* Europe IT Outsourcing
+* https://www.europeitoutsourcing.com
+
+## Technologies
+* HTML
+* CSS
+* JavaScript
+## Tools
+* Github https://github.com/
+* Visual Studio Code https://code.visualstudio.com/
+* HTML Syntax Checker  Ctrl + P and then paste ext install HTMLHint
+* СSS Syntax Checker  Ctrl + P and then paste ext install csslint
 ## Standards
 * HTML Validation https://validator.w3.org/
 * CSS validation https://jigsaw.w3.org/css-validator/
@@ -23,8 +27,8 @@ HTML Syntax Checker  Ctrl + P and then paste ext install HTMLHint
 ## Specifications
 * The grid system is using Flexbox - no float https://getbootstrap.com/docs/4.1/layout/grid/
 * CSS Variables are used for colors, size, rounded, padding, shadow on hover, bordered, top|half|bottom bordered
-* Contents
 
+## Contents
 ### Base:
 * Head code
 * Variables, colors, size, rounded, padding, shadow on hover, bordered, top|half|bottom bordered
