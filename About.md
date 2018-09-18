@@ -14,69 +14,67 @@ Github https://github.com/
 Visual Studio Code https://code.visualstudio.com/
 HTML Syntax Checker  Ctrl + P and then paste ext install HTMLHint
 СSS Syntax Checker  Ctrl + P and then paste ext install csslint
-Standards
-HTML Validation https://validator.w3.org/
-CSS validation https://jigsaw.w3.org/css-validator/
-Cross-browsing https://www.browserling.com/
-Mobile friendly https://search.google.com/test/mobile-friendly
-Code formatting (Shift + Alt + F)
-Specifications
-The grid system is using Flexbox - no float https://getbootstrap.com/docs/4.1/layout/grid/
-CSS Variables are used for colors, size, rounded, padding, shadow on hover, bordered, top|half|bottom bordered
-Contents
+## Standards
+* HTML Validation https://validator.w3.org/
+* CSS validation https://jigsaw.w3.org/css-validator/
+* Cross-browsing https://www.browserling.com/
+* Mobile friendly https://search.google.com/test/mobile-friendly
+* Code formatting (Shift + Alt + F)
+## Specifications
+* The grid system is using Flexbox - no float https://getbootstrap.com/docs/4.1/layout/grid/
+* CSS Variables are used for colors, size, rounded, padding, shadow on hover, bordered, top|half|bottom bordered
+* Contents
 
-Base:
+### Base:
+* Head code
+* Variables, colors, size, rounded, padding, shadow on hover, bordered, top|half|bottom bordered
+* Layouts, wide, full- width, boxed, 1,2,3,4 columns
+* grid 1,2,3,4,5,6 columns
+* typography
 
-Head code
-Variables, colors, size, rounded, padding, shadow on hover, bordered, top|half|bottom bordered
-Layouts, wide, full- width, boxed, 1,2,3,4 columns
-grid 1,2,3,4,5,6 columns
-typography
-Basic Elements:
+### Basic Elements:
+* Headings
+* buttons
+* Labels and budgets
+* dividers
+* Quotes
+* Tables
+* Pagination
+* Alerts
+* Promo boxes
 
-Headings
-buttons
-Labels and budgets
-dividers
-Quotes
-Tables
-Pagination
-Alerts
-Promo boxes
-Complex Elements:
+### Complex Elements:
+* Menus
+* Cards
+* toggles and accordions
+* Tabs
+* Parallax
+* process steps
+* Maps
+### Visual elements:
+* Carousel
+* Slider
+* Galleries
+* lightbox
+* Video embed
+* Thumbnails
 
-Menus
-Cards
-toggles and accordions
-Tabs
-Parallax
-process steps
-Maps
-Visual elements:
+### Form elements:
+* Form elements
+* data picker
+* range slider
+* Star rating
+* Select picker
+* select splitter
+* radio and checkbox
 
-Carousel
-Slider
-Galleries
-lightbox
-Video embed
-Thumbnails
-Form elements:
-
-Form elements
-data picker
-range slider
-Star rating
-Select picker
-select splitter
-radio and checkbox
-Sections:
-
-Promo boxes
-Header
-Side Panel
-Page Header
-Footer
-Sections
+### Sections:
+* Promo boxes
+* Header
+* Side Panel
+* Page Header
+* Footer
+* Sections
 
 ### Widgets:
 * Pricing table
